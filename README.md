@@ -6,7 +6,7 @@ backoffice con impresoras térmicas, gaveta y lector de códigos.
 ## Descargar
 
 - **Windows:** [Quetzalink-Setup.exe](https://github.com/Quetzalink/quetzalink-desktop/releases/latest/download/Quetzalink-Setup.exe)
-- **Mac (Apple Silicon):** muy pronto.
+- **Mac (Apple Silicon):** [Quetzalink-mac-arm64.dmg](https://github.com/Quetzalink/quetzalink-desktop/releases/latest/download/Quetzalink-mac-arm64.dmg)
 
 La app se actualiza sola. Este repositorio solo contiene los instaladores publicados.
 
